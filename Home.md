@@ -15,7 +15,7 @@ Table des matières
 - 1.1 Enjeu
 - 1.2 Contextualisation
 - 1.3 Structure de ce mémoire
-- 2 Vue d’eŶseŵďle de la plateforŵe JetPaĐk Data
+- 2 Vue d’ensemble sur la plateforme JetPack Data
 - 2.1 Présentation de la plateforme
 - 2.2 Technologies utilisées et architecture simplifiée de la plateforme
 - 2.3 Description des jeux de données utilisés
